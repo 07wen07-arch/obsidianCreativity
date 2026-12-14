@@ -1,0 +1,4 @@
+interface:
+  display_name: "教材转 Obsidian 笔记"
+  short_description: "按教材章节和已有笔记风格续写知识点，核对来源、图表与双链"
+  default_prompt: "用 $textbook-to-obsidian 按这份教材和我的笔记样例续写指定章节，保留原文并核对页码、例题和双链。"
